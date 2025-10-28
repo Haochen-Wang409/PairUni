@@ -1,0 +1,11 @@
+__pycache__/
+wandb/
+checkpoints/
+.vscode/
+outputs/
+.DS_Store
+.idea
+data
+images
+nohup.out
+*.jsonl

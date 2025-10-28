@@ -1,0 +1,14 @@
+transformers==4.50.0
+trl==0.16.0
+flash_attn==2.7.2.post1
+timm
+deepspeed
+diffusers==0.30.1
+omegaconf
+jaxtyping
+typeguard
+scikit-learn
+addict
+peft
+numpy
+rapidfuzz
