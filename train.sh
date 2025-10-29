@@ -1,6 +1,6 @@
 #!/bin/bash
 
-RUN_NAME="onepoint5k_pair15k_0921_1b_sim_onepoint1"
+RUN_NAME="PairUni"
 QWEN_PATH="deepseek-ai/Janus-Pro-1B"
 pair_data_path="data/trainset.jsonl"
 OUTPUT_DIR="checkpoints/$RUN_NAME"

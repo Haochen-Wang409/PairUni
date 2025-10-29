@@ -1,12 +1,10 @@
 # PairUni: Unified Multimodal Training with GRPO
 
-This repository contains the implementation of unified multimodal language model training using Group Relative Policy Optimization (GRPO) for the Janus model series.
-
 ## 🔗 Links
 
-- **Paper**: [arXiv:XXXX.XXXXX](https://arxiv.org) (Coming soon)
-- **Model**: [🤗 Hugging Face](https://huggingface.co/deepseek-ai/Janus-Pro-1B)
-- **Data**: [🤗 Data](https://huggingface.co/deepseek-ai/Janus-Pro-1B)
+- **Paper**: [arXiv:XXXX.XXXXX](https://arxiv.org) 
+- **Model**: [🤗 Hugging Face](https://huggingface.co/)(coming soon)
+- **Data**: [🤗 Data](https://huggingface.co/)(coming soon)
 
 ## ✨ Abstract
 
@@ -17,6 +15,11 @@ To leverage this structure, we present Pair-GPRO, a pair-aware variant based on 
 It assigns a similarity score to each pair to modulate the advantage, strengthening learning from well-aligned examples and reducing task interference.We curate a high-quality dataset of 16K UG pairs named as PairUG for RL fine-tuning and evaluate PairUni on the powerful Janus-Pro UVLMs. Our approach achieves balanced improvements on various UVLMs, outperforming strong UVLMs RL baselines.
 
 ## 📊 Method Overview
+
+<div align="center">
+  <img src="figs/data show.png" alt="PairGRPO Method" width="800"/>
+  <p><em>Data Pipeline</em></p>
+</div>
 
 <div align="center">
   <img src="figs/GRPO.png" alt="PairGRPO Method" width="800"/>
@@ -123,8 +126,6 @@ The training data should be in JSONL format with paired examples:
     }
 }
 ```
-
-For more details on the dataset structure and examples, see [data+show.pdf](figs/data+show.pdf).
 
 ## 📝 Citation
 
