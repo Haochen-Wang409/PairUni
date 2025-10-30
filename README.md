@@ -2,7 +2,7 @@
 
 ## 🔗 Links
 
-- **Paper**: [arXiv:XXXX.XXXXX](https://arxiv.org) 
+- **Paper**: [arXiv](https://arxiv.org/pdf/2510.25682) 
 - **Model**: [🤗 Hugging Face](https://huggingface.co/)(coming soon)
 - **Data**: [🤗 Data](https://huggingface.co/)(coming soon)
 
